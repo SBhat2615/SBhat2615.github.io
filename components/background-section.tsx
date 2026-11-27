@@ -30,19 +30,21 @@ export function BackgroundSection() {
                     rel="noreferrer"
                     className={linkClass}
                   >
-                    {activity.org}
+                    {activity.title}
                     <span className="sr-only"> (opens in a new tab)</span>
                   </a>
                 ) : (
                   activity.org
                 )}
-                <span className="font-normal text-muted-foreground"> · {activity.kind}</span>
+                {!activity.href && <span className="font-normal text-muted-foreground"> · {activity.kind}</span>}
               </p>
               <p className="shrink-0 font-mono text-xs tracking-wide text-muted-foreground">
                 {activity.period}
               </p>
             </div>
-            <p className="mt-1 text-sm text-muted-foreground">{activity.title}</p>
+            <p className="mt-1 text-sm text-muted-foreground">
+              {activity.href ? `${activity.org} · ${activity.kind}` : activity.title}
+            </p>
             <ul className="mt-3 space-y-2">
               {activity.points.map((point) => (
                 <li

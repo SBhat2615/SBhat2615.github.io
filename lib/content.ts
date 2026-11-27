@@ -192,14 +192,14 @@ export const highlights = [
   },
   {
     period: "Feb 2026",
-    title: "InsightX — Deriv × lablab.ai AI Talent Sprint",
+    title: "Deriv × lablab.ai AI Talent Sprint — InsightX",
     org: "longbottom_universe",
     kind: "Hackathon team",
     location: "Remote",
     href: "https://lablab.ai/ai-hackathons/deriv-ai-talent-sprint/longbottomuniverse",
     points: [
-      "Built an AI-powered trading education concept that turns a trader’s own past trades into personalised learning moments, using behavioural insight and market context rather than generic tutorials.",
-      "Collaborated with Balaji Kartheek and Nevil Shah during the sprint.",
+      "Built InsightX, an AI educator that analyzes trades, explains core concepts, and turns trading activity into personalised learning moments.",
+      "Collaborated with Balaji Kartheek and Nevil Shah to deliver a working prototype in under 12 hours.",
     ],
   },
 ];
