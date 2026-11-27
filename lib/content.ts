@@ -202,49 +202,29 @@ export const activities = [
   },
 ];
 
-export const skills = [
+export const capabilities = [
   {
-    label: "Languages",
-    items: ["Python", "SQL", "C/C++"],
+    title: "Retrieval systems",
+    summary: "Grounded answers from messy enterprise data.",
+    tools: ["Milvus", "Elasticsearch", "Reranking", "Redis"],
+    proof: "Improved retrieval recall by 20% with hybrid dense and keyword search, reciprocal-rank fusion, and attribute filtering.",
   },
   {
-    label: "ML / AI",
-    items: [
-      "PyTorch",
-      "Hugging Face",
-      "vLLM",
-      "NVIDIA Triton",
-      "ONNX Runtime",
-      "Azure OpenAI",
-      "Vector search",
-      "Reranking",
-    ],
+    title: "LLM serving",
+    summary: "Production inference optimized for latency and cost.",
+    tools: ["vLLM", "Triton", "gRPC", "KV cache"],
+    proof: "Runs a self-hosted 27B model serving 100K+ daily requests while reducing monthly LLM spend from about $7K to $1K.",
   },
   {
-    label: "Frameworks and data",
-    items: [
-      "FastAPI",
-      "Django",
-      "Celery",
-      "Milvus",
-      "Elasticsearch",
-      "PostgreSQL",
-      "MySQL",
-      "Redis",
-      "LangChain",
-    ],
+    title: "ML infrastructure",
+    summary: "Reliable platforms that scale with demand.",
+    tools: ["Kubernetes", "KEDA", "Docker", "Prometheus"],
+    proof: "Built autoscaling across four Kubernetes clusters and cut query latency by up to 40× through optimized model serving.",
   },
   {
-    label: "Infrastructure",
-    items: [
-      "Kubernetes",
-      "Docker",
-      "KEDA",
-      "AWS (EC2, S3, SQS)",
-      "Prometheus",
-      "Grafana",
-      "CI/CD",
-      "gRPC",
-    ],
+    title: "Applied AI",
+    summary: "Evaluation and models built for real-world use.",
+    tools: ["PyTorch", "Hugging Face", "FastAPI", "SQL"],
+    proof: "Built LLM regression evaluation that reduced manual QA effort by 70%, alongside computer-vision and code-generation work.",
   },
 ];
