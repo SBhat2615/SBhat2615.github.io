@@ -1,5 +1,6 @@
 import { AboutSection } from "@/components/about-section";
 import { BackgroundSection } from "@/components/background-section";
+import { CapabilitiesSection } from "@/components/capabilities-section";
 import { ExperienceSection } from "@/components/experience-section";
 import { Identity } from "@/components/identity";
 import { ProjectsSection } from "@/components/projects-section";
@@ -18,6 +19,7 @@ export default function Home() {
       <Identity />
       <main id="content" tabIndex={-1} className="outline-none">
         <AboutSection />
+        <CapabilitiesSection />
         <ExperienceSection />
         <ProjectsSection />
         <BackgroundSection />

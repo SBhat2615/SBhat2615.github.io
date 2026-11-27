@@ -28,9 +28,9 @@ export const verse = {
 
 export const nav = [
   { id: "about", label: "About" },
+  { id: "capabilities", label: "Capabilities" },
   { id: "experience", label: "Experience" },
   { id: "projects", label: "Projects" },
-  { id: "education", label: "Education" },
   { id: "contact", label: "Contact" },
 ] as const;
 
@@ -134,6 +134,13 @@ export type Project = {
 };
 
 export const projects: Project[] = [
+  {
+    name: "Kannada NLP",
+    href: "https://github.com/SBhat2615/Kannada-NLP",
+    detail:
+      "NLP work for South Indian Dravidian languages, exploring machine translation and Kannada part-of-speech tagging with Bi-LSTM and BERT models.",
+    tags: ["Python", "BERT", "Bi-LSTM", "NLP"],
+  },
   {
     name: "Job board",
     href: "https://github.com/SBhat2615/job-board",

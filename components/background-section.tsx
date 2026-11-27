@@ -1,5 +1,5 @@
 import { Section } from "@/components/section";
-import { activities, education, profile, skills } from "@/lib/content";
+import { activities, education, profile } from "@/lib/content";
 
 const linkClass =
   "text-foreground underline decoration-border underline-offset-4 transition-colors hover:decoration-saffron";
@@ -15,7 +15,7 @@ const contacts = [
 export function BackgroundSection() {
   return (
     <>
-      <Section id="education" title="Education" tone="base">
+      <Section id="background" title="Background" tone="raised">
         <div className="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6">
           <h3 className="font-display text-2xl tracking-tight text-foreground">
             {education.school}
@@ -60,21 +60,6 @@ export function BackgroundSection() {
           </div>
         ))}
 
-        <h3 className="mt-12 text-sm font-medium text-foreground">Skills</h3>
-        <dl className="mt-4 grid gap-5 sm:grid-cols-2">
-          {skills.map((group) => (
-            <div key={group.label}>
-              <dt className="font-mono text-xs tracking-wide text-saffron">{group.label}</dt>
-              <dd className="mt-1.5 text-sm leading-relaxed text-muted-foreground">
-                {group.items.map((item) => (
-                  <span key={item} className="skill-chip">
-                    {item}
-                  </span>
-                ))}
-              </dd>
-            </div>
-          ))}
-        </dl>
       </Section>
 
       <Section id="contact" title="Contact" tone="warm">
