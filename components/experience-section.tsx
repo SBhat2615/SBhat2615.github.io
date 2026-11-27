@@ -40,6 +40,15 @@ export function ExperienceSection() {
               {role.location ? (
                 <span className="text-muted-foreground"> · {role.location}</span>
               ) : null}
+              {role.project ? (
+                <>
+                  <span className="text-muted-foreground"> · </span>
+                  <a href={role.project.href} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 text-muted-foreground underline decoration-border underline-offset-4 hover:text-saffron">
+                    {role.project.name} <ArrowUpRight aria-hidden="true" className="size-3" />
+                    <span className="sr-only"> (opens in a new tab)</span>
+                  </a>
+                </>
+              ) : null}
             </p>
 
             <div className="mt-5 space-y-6">

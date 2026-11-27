@@ -51,6 +51,7 @@ export type Role = {
   org: string;
   orgUrl?: string;
   location?: string;
+  project?: { name: string; href: string };
   groups: HighlightGroup[];
 };
 
@@ -100,26 +101,14 @@ export const roles: Role[] = [
     title: "PRISM Intern",
     org: "Samsung R&D Institute India",
     location: "Remote",
+    project: { name: "Research paper", href: "https://www.researchgate.net/publication/392877166_Secure_Code_Generation_with_CodeT5_Leveraging_Large_Language_Models_and_CVE_Dataset" },
     groups: [
       {
         heading: "",
         items: [
           "Fine-tuned CodeT5 for text-to-code generation on CVE security patches. CodeBLEU improved by 2% over the baseline. Built and cleaned a multi-task training dataset.",
+          "Co-authored a 2025 conference paper on secure code generation with CodeT5 and CVE data.",
           "Received a Certificate of Excellence, ranked among the top five projects in the internship.",
-        ],
-      },
-    ],
-  },
-  {
-    period: "2023",
-    title: "NLP Intern",
-    org: "MIT AI Lab",
-    groups: [
-      {
-        heading: "South Indian language NLP",
-        items: [
-          "Contributed to NLP research for South Indian Dravidian languages, with a focus on machine translation and Kannada language processing.",
-          "Built part-of-speech taggers using Bi-LSTM and BERT models; the project code and experiments are available on GitHub.",
         ],
       },
     ],
@@ -131,11 +120,27 @@ export const roles: Role[] = [
     location: "Manipal, Karnataka",
     groups: [
       {
-        heading: "Edge computer vision",
+        heading: "",
         items: [
           "Built a YOLOv8 person-detection model for drone imagery from forest-fire zones, reaching 93.4% test accuracy.",
           "Adapted the model for an edge deployment path, exporting it to TensorFlow Lite and packaging the inference service in Docker for an NVIDIA Torizon device.",
           "Delivered an on-device detection workflow designed to help locate people in difficult-to-access emergency areas without depending on cloud inference.",
+        ],
+      },
+    ],
+  },
+  {
+    period: "May 2023",
+    title: "NLP Intern",
+    org: "MIT AI Lab",
+    location: "Manipal, Karnataka",
+    project: { name: "Kannada NLP", href: "https://github.com/SBhat2615/Kannada-NLP" },
+    groups: [
+      {
+        heading: "",
+        items: [
+          "Contributed to NLP research for South Indian Dravidian languages, with a focus on machine translation and Kannada language processing.",
+          "Built part-of-speech taggers using Bi-LSTM and BERT models.",
         ],
       },
     ],
@@ -150,13 +155,6 @@ export type Project = {
 };
 
 export const projects: Project[] = [
-  {
-    name: "Kannada NLP",
-    href: "https://github.com/SBhat2615/Kannada-NLP",
-    detail:
-      "NLP work for South Indian Dravidian languages, exploring machine translation and Kannada part-of-speech tagging with Bi-LSTM and BERT models.",
-    tags: ["Python", "BERT", "Bi-LSTM", "NLP"],
-  },
   {
     name: "Job board",
     href: "https://github.com/SBhat2615/job-board",
