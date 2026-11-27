@@ -2,9 +2,9 @@ import { Section } from "@/components/section";
 
 const skillGroups = [
   { label: "Languages", items: ["Python", "SQL", "C/C++"] },
-  { label: "ML & AI", items: ["PyTorch", "Hugging Face", "vLLM", "NVIDIA Triton", "ONNX Runtime", "Azure OpenAI", "Vector search", "Reranking"] },
-  { label: "Frameworks & data", items: ["FastAPI", "Django", "Celery", "Milvus", "Elasticsearch", "PostgreSQL", "MySQL", "Redis", "LangChain"] },
-  { label: "Infrastructure", items: ["Kubernetes", "Docker", "KEDA", "AWS (EC2, S3, SQS)", "Prometheus", "Grafana", "CI/CD", "gRPC"] },
+  { label: "ML & AI", items: ["PyTorch", "Hugging Face", "vLLM", "NVIDIA Triton", "ONNX Runtime", "Azure OpenAI", "Vector search", "Reranking", "YOLOv8", "TensorFlow Lite", "BERT", "Bi-LSTM", "CodeT5", "faster-whisper", "Qwen3-ASR", "LLM evaluation"] },
+  { label: "Frameworks & data", items: ["FastAPI", "Django", "Django REST framework", "Celery", "Milvus", "Elasticsearch", "PostgreSQL", "MySQL", "SQLite", "Redis", "LangChain", "pytest"] },
+  { label: "Infrastructure", items: ["Kubernetes", "Docker", "KEDA", "AWS (EC2, S3, SQS)", "Prometheus", "Grafana", "CI/CD", "gRPC", "WebSocket"] },
 ];
 
 export function CapabilitiesSection() {
