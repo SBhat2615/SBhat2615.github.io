@@ -19,8 +19,8 @@ export default function Home() {
       <Identity />
       <main id="content" tabIndex={-1} className="outline-none">
         <AboutSection />
-        <CapabilitiesSection />
         <ExperienceSection />
+        <CapabilitiesSection />
         <ProjectsSection />
         <BackgroundSection />
       </main>

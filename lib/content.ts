@@ -28,8 +28,8 @@ export const verse = {
 
 export const nav = [
   { id: "about", label: "About" },
-  { id: "capabilities", label: "Capabilities" },
   { id: "experience", label: "Experience" },
+  { id: "capabilities", label: "Skills" },
   { id: "projects", label: "Projects" },
   { id: "contact", label: "Contact" },
 ] as const;
