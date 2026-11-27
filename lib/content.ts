@@ -50,7 +50,7 @@ export type Role = {
   title: string;
   org: string;
   orgUrl?: string;
-  location: string;
+  location?: string;
   groups: HighlightGroup[];
 };
 
@@ -111,15 +111,31 @@ export const roles: Role[] = [
     ],
   },
   {
+    period: "2023",
+    title: "NLP Intern",
+    org: "MIT AI Lab",
+    groups: [
+      {
+        heading: "South Indian language NLP",
+        items: [
+          "Contributed to NLP research for South Indian Dravidian languages, with a focus on machine translation and Kannada language processing.",
+          "Built part-of-speech taggers using Bi-LSTM and BERT models; the project code and experiments are available on GitHub.",
+        ],
+      },
+    ],
+  },
+  {
     period: "Jun 2023 — Aug 2023",
     title: "AI Intern",
     org: "IoTracX Pvt. Ltd.",
     location: "Manipal, Karnataka",
     groups: [
       {
-        heading: "",
+        heading: "Edge computer vision",
         items: [
-          "Built a YOLOv8 model for locating people in forest-fire zones, at 93.4% test accuracy on drone imagery. Deployed it as TensorFlow Lite on an NVIDIA Torizon device via Docker.",
+          "Built a YOLOv8 person-detection model for drone imagery from forest-fire zones, reaching 93.4% test accuracy.",
+          "Adapted the model for an edge deployment path, exporting it to TensorFlow Lite and packaging the inference service in Docker for an NVIDIA Torizon device.",
+          "Delivered an on-device detection workflow designed to help locate people in difficult-to-access emergency areas without depending on cloud inference.",
         ],
       },
     ],

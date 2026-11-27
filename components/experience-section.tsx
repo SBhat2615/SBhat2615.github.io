@@ -37,7 +37,9 @@ export function ExperienceSection() {
             </div>
             <p className="mt-1.5 text-sm">
               <span className="font-medium text-saffron">{role.title}</span>
-              <span className="text-muted-foreground"> · {role.location}</span>
+              {role.location ? (
+                <span className="text-muted-foreground"> · {role.location}</span>
+              ) : null}
             </p>
 
             <div className="mt-5 space-y-6">
