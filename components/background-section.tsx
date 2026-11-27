@@ -1,5 +1,5 @@
 import { Section } from "@/components/section";
-import { activities, education, profile } from "@/lib/content";
+import { highlights, profile } from "@/lib/content";
 
 const linkClass =
   "text-foreground underline decoration-border underline-offset-4 transition-colors hover:decoration-saffron";
@@ -15,28 +15,27 @@ const contacts = [
 export function BackgroundSection() {
   return (
     <>
-      <Section id="background" title="Background" tone="raised">
-        <div className="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6">
-          <h3 className="font-display text-2xl tracking-tight text-foreground">
-            {education.school}
-          </h3>
-          <p className="shrink-0 font-mono text-xs tracking-wide text-muted-foreground">
-            {education.period}
-          </p>
-        </div>
-        <p className="mt-1.5 text-sm">
-          <span className="font-medium text-saffron">{education.credential}</span>
-          <span className="text-muted-foreground">
-            {" "}
-            · {education.detail} · {education.location}
-          </span>
-        </p>
-
-        {activities.map((activity) => (
-          <div key={activity.title} className="mt-8 border-l border-border pl-4">
+      <Section id="highlights" title="Leadership & Highlights" tone="raised">
+        {highlights.map((activity, index) => (
+          <div
+            key={activity.title}
+            className={`${index === 0 ? "" : "mt-8"} border-l border-border pl-4`}
+          >
             <div className="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6">
               <p className="text-base font-medium text-foreground">
-                {activity.org}
+                {activity.href ? (
+                  <a
+                    href={activity.href}
+                    target="_blank"
+                    rel="noreferrer"
+                    className={linkClass}
+                  >
+                    {activity.org}
+                    <span className="sr-only"> (opens in a new tab)</span>
+                  </a>
+                ) : (
+                  activity.org
+                )}
                 <span className="font-normal text-muted-foreground"> · {activity.kind}</span>
               </p>
               <p className="shrink-0 font-mono text-xs tracking-wide text-muted-foreground">

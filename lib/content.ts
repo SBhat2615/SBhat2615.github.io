@@ -31,13 +31,13 @@ export const nav = [
   { id: "experience", label: "Experience" },
   { id: "capabilities", label: "Skills" },
   { id: "projects", label: "Projects" },
+  { id: "highlights", label: "Highlights" },
   { id: "contact", label: "Contact" },
 ] as const;
 
 export const about = [
   "At Avaamo, I work on turning unstructured enterprise data into answers people can find and trust. My work spans document processing, search and retrieval, and low-latency model serving. I also focus on making these systems efficient and reliable in production through caching, autoscaling, continuous evaluation, and observability.",
   "Before Avaamo, I was a PRISM intern at Samsung R&D Institute India, where I fine-tuned CodeT5 for code generation from CVE security patches. At IoTracX, I trained a YOLOv8 model to detect people in drone imagery from forest-fire zones and deployed it on an edge device.",
-  "I graduated from Manipal Institute of Technology in 2024 with a B.Tech in Computer Science and Engineering.",
 ];
 
 export type HighlightGroup = {
@@ -178,15 +178,7 @@ export const projects: Project[] = [
   },
 ];
 
-export const education = {
-  school: "Manipal Institute of Technology",
-  credential: "B.Tech, Computer Science and Engineering",
-  period: "2020 — 2024",
-  detail: "CGPA 8.81 / 10",
-  location: "Manipal, Karnataka",
-};
-
-export const activities = [
+export const highlights = [
   {
     period: "Sep 2021 — Oct 2023",
     title: "Coding Subsystem Lead",
@@ -196,6 +188,18 @@ export const activities = [
     points: [
       "Global top-12 finish in the 2022 International Virtual RobotX Competition, on a real-time perception system.",
       "Project lead for the team that placed 2nd of 42 at MIT Techfest. Led a 25-member computer vision team.",
+    ],
+  },
+  {
+    period: "Feb 2026",
+    title: "InsightX — Deriv × lablab.ai AI Talent Sprint",
+    org: "longbottom_universe",
+    kind: "Hackathon team",
+    location: "Remote",
+    href: "https://lablab.ai/ai-hackathons/deriv-ai-talent-sprint/longbottomuniverse",
+    points: [
+      "Built an AI-powered trading education concept that turns a trader’s own past trades into personalised learning moments, using behavioural insight and market context rather than generic tutorials.",
+      "Collaborated with Balaji Kartheek and Nevil Shah during the sprint.",
     ],
   },
 ];

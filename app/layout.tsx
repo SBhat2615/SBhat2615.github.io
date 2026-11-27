@@ -73,10 +73,6 @@ const jsonLd = {
     addressLocality: "Bengaluru",
     addressCountry: "IN",
   },
-  alumniOf: {
-    "@type": "CollegeOrUniversity",
-    name: "Manipal Institute of Technology",
-  },
   worksFor: {
     "@type": "Organization",
     name: "Avaamo",
