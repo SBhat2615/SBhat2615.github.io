@@ -10,11 +10,10 @@ const skillGroups = [
 export function CapabilitiesSection() {
   return (
     <Section id="capabilities" title="Skills" tone="base">
-      <p className="mb-6 text-sm text-muted-foreground">Scroll each row to explore the tools I work with.</p>
       <div className="space-y-6">
         {skillGroups.map((group) => (
           <div key={group.label}>
-            <h3 className="mb-3 font-mono text-xs tracking-wide text-saffron">{group.label}</h3>
+            <h3 className="mb-3 text-base font-medium text-foreground">{group.label}</h3>
             <div role="region" aria-label={`${group.label} skills, scroll horizontally`} tabIndex={0} className="overflow-x-auto rounded-md pb-3 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-saffron">
               <ul className="flex w-max gap-2">
                 {group.items.map((item) => (
